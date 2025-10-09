@@ -1,0 +1,26 @@
+grpc-coffeeshop/
+├─ go.mod
+├─ Makefile
+├─ README.md
+├─ proto/
+│ └─ coffee/v1/coffee.proto
+├─ internal/
+│ ├─ domain/
+│ │ └─ order.go
+│ ├─ storage/
+│ │ └─ memstore.go
+│ ├─ service/
+│ │ └─ ordersvc.go
+│ └─ interceptors/
+│ ├─ auth.go
+│ ├─ logging.go
+│ └─ recover.go
+├─ cmd/
+│ ├─ server/main.go
+│ └─ client/main.go
+├─ certificates/ (dev only; optional)
+│ ├─ server.crt
+│ ├─ server.key
+│ └─ ca.crt
+└─ tests/
+└─ ordersvc_test.go
